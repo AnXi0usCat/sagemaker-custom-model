@@ -1,5 +1,5 @@
 pandas
 gunicorn
 gevent
-lightgbm==2.3.0
+lightgbm==4.7.0
 sklearn
